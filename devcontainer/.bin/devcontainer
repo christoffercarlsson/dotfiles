@@ -247,7 +247,7 @@ start_container() {
     *) runtime_flags=(--publish 127.0.0.1::22 --hostname "$name") ;;
     esac
 
-    "$runtime" run -d --rm \
+    "$runtime" run -d \
         --name "$name" \
         --cpus "$cpus" \
         --memory "$memory" \
